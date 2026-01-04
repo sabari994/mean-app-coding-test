@@ -1,0 +1,48 @@
+<nav class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100 shadow-sm">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-20 items-center">
+      
+      <div class="flex-shrink-0">
+        <span class="text-2xl font-black text-indigo-600 tracking-tighter cursor-default">
+          MY<span class="text-slate-900">KART</span>
+        </span>
+      </div>
+
+      <div class="hidden md:flex space-x-8 items-center">
+        <a routerLink="/dashboard" 
+           routerLinkActive="text-indigo-600 border-indigo-600" 
+           class="text-sm font-bold text-slate-600 hover:text-indigo-600 border-b-2 border-transparent py-2 transition-all duration-200">
+          Dashboard
+        </a>
+        
+        <a routerLink="/products" 
+           routerLinkActive="text-indigo-600 border-indigo-600" 
+           class="text-sm font-bold text-slate-600 hover:text-indigo-600 border-b-2 border-transparent py-2 transition-all duration-200">
+          Products
+        </a>
+
+        <div class="h-6 w-[1px] bg-slate-200 mx-2"></div>
+
+        <a routerLink="/login" 
+           class="text-sm font-bold text-slate-600 hover:text-indigo-600 transition-colors">
+          Login
+        </a>
+
+        <a routerLink="/register" 
+           class="bg-slate-900 text-white px-6 py-2.5 rounded-xl text-sm font-bold hover:bg-black hover:shadow-lg hover:shadow-slate-200 transition-all active:scale-95">
+          Get Started
+        </a>
+      </div>
+
+      <div class="md:hidden flex items-center">
+        <button class="text-slate-600 p-2">
+          <span class="font-bold text-sm uppercase tracking-widest">Menu</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<div class="min-h-screen bg-slate-50/50">
+  <router-outlet></router-outlet>
+</div>
